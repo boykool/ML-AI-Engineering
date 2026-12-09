@@ -26,3 +26,7 @@ TRY.ipynb
 
 # Downloaded dataset (opendatasets)
 weather-dataset-rattle-package/
+
+# Generated data and model artifacts
+*.parquet
+*.joblib
