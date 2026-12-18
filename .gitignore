@@ -30,3 +30,6 @@ weather-dataset-rattle-package/
 # Generated data and model artifacts
 *.parquet
 *.joblib
+
+# Kaggle API credentials
+.kaggle/
