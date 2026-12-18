@@ -33,3 +33,6 @@ weather-dataset-rattle-package/
 
 # Kaggle API credentials
 .kaggle/
+
+# Kaggle submission files
+submission_*.csv
