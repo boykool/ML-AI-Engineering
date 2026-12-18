@@ -12,4 +12,5 @@ plotly==7.1.0
 ipykernel==7.3.0
 nbformat==5.11.1
 opendatasets==0.1.22
+kagglehub==1.0.3
 pyarrow==26.0.1
